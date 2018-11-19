@@ -8,4 +8,4 @@ Deseo construir desde cero una micro framework en **PHP**, siguiendo el _Patron_
 
 Continuamos centrándonos en el desarrollo tomando como mínima versión de **PHP** _orientado a objetos_ y ya están intentando utilizar esos grandes frameworks sin tener claro como es el ciclo de vida de una petición, como todos los archivos están relacionados y como su núcleo funciona. Si usted nunca trabajo con frameworks o esta indeciso con cual framework desea iniciar a aprender, o quizá usted ya esta aprendiendo un framework y tiene dificultades entendiendo como funciona, yo lo invito a realizar este curso.
 
-Sea bienvenido de nuevo y nos vemos en la [siguiente entrega](./patron-mvc.md).
+Sea bienvenido de nuevo y nos vemos en la [siguiente entrega](./patron-mvc).
