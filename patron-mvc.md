@@ -20,8 +20,5 @@ En esta sección del curso vamos a hablar sobre **MVC**, el cual es un Patron de
 Imaginémonos que un usuario acceda a la ruta '[https://www.app.com/login]()', el inicializador de nuestra aplicación va a pasar la petición para un controlador, el debe entender que acción debe realizar, en este caso debe devolver una vista con el formulario de _login_, una vez devuelto el formulario, el usuario ingresara la información de login (_usuario/contraseña_), nuevamente esa acción llegara a un controlador por medio del ruteo, el controlador hará la acción necesaria, se comunicara con el modelo para comprobar si existe en la base de datos un registro con ese _usuario/contraseña_, el modelo
 
 
-
-https://www.app.com/login
-
-
-https://www.app.com/login
+| Acceso denegado |
+|:-------------:|

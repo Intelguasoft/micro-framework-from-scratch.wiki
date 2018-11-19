@@ -44,3 +44,6 @@ La estructura final de carpetas queda conformada de la siguiente manera:
     |
 
 ```
+
+| Acceso denegado |
+|:-------------:|
