@@ -1,6 +1,6 @@
 # µFramework desde cero
 
-Mi nombre es **Henry Díaz**, **Programador Full Stack**, residente en el area de _Morales Izabal, Guatemala_
+>***@intelguasoft, Full Stack Programmer***
 
 Vamos a empezar un curso denominado **µFramework desde cero**.
 
