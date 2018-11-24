@@ -15,7 +15,7 @@ Tomando en cuenta que tenemos una carpeta principal de nuestro proyecto, que de 
 
 - ***core*** en esta carpeta están los archivos que forman parte del núcleo del framework.
 
-- ***database*** para el almacenamiento de información en modo fichero. Internamente contiene la siguiente estructura de carpetas:
+- ***storage*** para el almacenamiento de información en modo fichero. Internamente contiene la siguiente estructura de carpetas:
 
   - ***uploads*** para el almacenamiento de ficheros subidos al server
   - ***database*** para el almacenamiento de ficheros de base de datos SQLite. (por el momento, mas adelante trabajaremos con otros motores de base de datos)
@@ -24,26 +24,23 @@ La estructura final de carpetas queda conformada de la siguiente manera:
 
 ```bash
   <raiz>
-    |
     |--> app
-    |  |--> Models
-    |  |--> Views
-    |  |--> Controllers
+    |    |--> Models
+    |    |--> Views
+    |    |--> Controllers
     |
     |--> public
-    |  |-->index.php
     |
     |--> core
     |
     |--> storage
-    |  |--> uploads
-    |  |--> database
+    |    |--> uploads
+    |    |--> database
     |
-    |
-    |
-    |
-
 ```
 
-| Acceso denegado |
-|:-------------:|
+Por el momento esta es la estructura de carpetas con la que empezaremos a darle vida a nuestro framework, posible mente en posteriores lecciones agregaremos mas carpetas como vayan siendo necesarias.
+
+>NOTA: Esta sección puede estar cambiando según sea necesaria, trate de estar pendiente de ella.
+
+Nos vemos en la [siguiente entrada](composer)
