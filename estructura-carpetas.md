@@ -4,7 +4,7 @@
 
 En esta sección vamos a comenzar nuestro proyecto creando una estructura de carpetas con la cual de ahora en adelante debemos respetar.
 
-Tomando en cuenta que tenemos una carpeta principal de nuestro proyecto, que de ahora en adelante denominaremos **_raíz_**, partimos con la siguiente estructura de carpetas:
+Tomando en cuenta que tenemos una carpeta principal de nuestro proyecto, que de ahora en adelante denominaremos **_carpeta-raíz_**, partimos con la siguiente estructura de carpetas:
 
 - ***app*** esta carpeta contendrá todas las clases **PHP** de nuestro proyecto, por consiguiente en ella encontraremos las carpetas _Models_, _Views_ y _Controllers_ respectivamente.
   - ***Models*** En esta carpeta se deberán colocar los modelos.
@@ -23,7 +23,7 @@ Tomando en cuenta que tenemos una carpeta principal de nuestro proyecto, que de 
 La estructura final de carpetas queda conformada de la siguiente manera:
 
 ```bash
-  <raiz>
+  <carpeta-raiz>
     |--> app
     |    |--> Models
     |    |--> Views
